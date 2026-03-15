@@ -1,0 +1,7 @@
+Hola este archivo elimina lineas done
+se contiene la palabra
+hola 
+por ende no deberias ver la siguiente linea ya que dice
+hola mundo
+hola
+sdja
